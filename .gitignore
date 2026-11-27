@@ -1,0 +1,21 @@
+## .NET & C#
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+appsettings.Development.json
+
+## Node & Angular
+cargodesk-ui/node_modules/
+cargodesk-ui/dist/
+cargodesk-ui/.angular/
+.npm
+npm-debug.log*
+
+## OS generated files
+.DS_Store
+Thumbs.db

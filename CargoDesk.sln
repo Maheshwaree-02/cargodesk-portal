@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoDesk.Api", "CargoDesk.Api\CargoDesk.Api.csproj", "{BB046911-E666-4626-8E80-0A2AC050A36E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoDesk.Core", "CargoDesk.Core\CargoDesk.Core.csproj", "{766C8076-D487-4EBB-9763-5B11E3F6128D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoDesk.Tests", "CargoDesk.Tests\CargoDesk.Tests.csproj", "{A2E3A31E-5751-4988-8A28-59FF5E925B1D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB046911-E666-4626-8E80-0A2AC050A36E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB046911-E666-4626-8E80-0A2AC050A36E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB046911-E666-4626-8E80-0A2AC050A36E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB046911-E666-4626-8E80-0A2AC050A36E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{766C8076-D487-4EBB-9763-5B11E3F6128D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{766C8076-D487-4EBB-9763-5B11E3F6128D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{766C8076-D487-4EBB-9763-5B11E3F6128D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{766C8076-D487-4EBB-9763-5B11E3F6128D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2E3A31E-5751-4988-8A28-59FF5E925B1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2E3A31E-5751-4988-8A28-59FF5E925B1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2E3A31E-5751-4988-8A28-59FF5E925B1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2E3A31E-5751-4988-8A28-59FF5E925B1D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
